@@ -1,3 +1,7 @@
+## Starting the Gcloud shell
+* Go to ```https://console.cloud.google.com```
+* Log in 
+* Start a Google Cloud Shell 
 ## Installation
 This is the installation wiki
 * First Clone The repository in your Gcloud Shell server
