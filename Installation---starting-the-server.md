@@ -37,3 +37,31 @@ https://www.minecraft.net/en-us/download/server
 ###  AND YOU ARE DONE
 
 
+## Starting The Server
+* Check if you are in the minecraft_server directory is must look something like this
+```
+your_username@cloudshell:~/minecraftserver 
+```
+* To start the server you have to run the follow script with the following command 
+```
+./startserver.sh
+```  
+* To check the running Screen Sections and to confirm those you can do the following command
+```
+screen -ls
+```
+* To connect to a session you can do the following command
+```
+screen -r **server*
+```
+* **condition* the presented condition is for live sections which must be (ngrok or server)
+* To stop the server do the following command
+
+```
+./stop.sh
+```
+
+* Now edit the eula.txt file
+* Do server.properties OnlineMode = false if you are using a 3rd party launcher for example Tlauncher or something else if you don't want the authentication with the microsoft/mojang.
+
+Everything else such as Latest.Logs and The world will be in the server folder that we created earlier with the install.sh script
